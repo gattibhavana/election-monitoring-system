@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Election Monitoring System</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app-container">
+    <nav class="top-nav">
+        <div class="brand">
+            <i class="fa-solid fa-vote-yea" style="font-size: 2rem;"></i> 
+            <div class="brand-text">
+                <span style="letter-spacing: 0.5px;">ELECTION MONITORING SYSTEM</span>
+                <span style="font-size: 0.8rem; font-weight: 400; color: #bfdbfe; margin-top: 2px;">INSPIRING UPCOMING VOTERS</span>
+            </div>
+        </div>
+        <div class="role-switcher">
+            <i class="fa-solid fa-user-circle"></i>
+            <select id="roleSelector">
+                <option value="">-- Select Role --</option>
+                <option value="analyst">Data Analyst</option>
+                <option value="admin">Admin</option>
+                <option value="citizen">Citizen</option>
+                <option value="observer">Observer</option>
+            </select>
+        </div>
+    </nav>
+
+    <main id="dashboard">
+        <div style="text-align: center; padding-top: 100px;">
+            <i class="fa-solid fa-chart-simple" style="font-size: 4rem; color: #cbd5e1;"></i>
+            <h2 style="color: #64748b; margin-top: 20px;">Welcome to the Command Center</h2>
+            <p style="color: #94a3b8;">Select your role to begin monitoring.</p>
+        </div>
+    </main>
+
+    <footer>&copy; 2025 Election Monitoring System | Inspiring Upcoming Voters</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
